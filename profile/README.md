@@ -1,5 +1,3 @@
-<h1><img src="https://satify.tech/assets/satify-logo.svg" alt="" width="72" height="72" align="left">&nbsp; SATIFY<br>&nbsp; <sup><sup>Pixels. Insights. Discoveries.</sup></sup></h1>
-
 SATIFY is a browser-based workspace for exploring and labelling satellite, aerial and drone imagery. It combines AI-assisted labelling with precise manual editing so 
 you can create training data for segmentation and object detection, and explore changes across scenes.
 
